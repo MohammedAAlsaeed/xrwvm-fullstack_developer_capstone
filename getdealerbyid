@@ -1,0 +1,2 @@
+curl -X GET http://localhost:3030/fetchDealer/29
+[{"_id":"6b14622dc5b6487daa1a2594","id":29,"city":"San Francisco","state":"California","address":"9 Harper Circle","zip":"94110","lat":"37.7509","long":"-122.4153","short_name":"Fix San","full_name":"Fix San Car Dealership","__v":0}]
