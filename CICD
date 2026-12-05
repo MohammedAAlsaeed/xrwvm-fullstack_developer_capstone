@@ -1,0 +1,63 @@
+GitHub Actions workflow: Lint Code (.github/workflows/main.yml)
+Run: https://github.com/MohammedAAlsaeed/xrwvm-fullstack_developer_capstone/actions/runs/47559895180
+Trigger: push to main (commit a60ecc9)
+Status: completed   Conclusion: success
+
+Job: Lint Python Files  -  success
+  ✓ Set up job
+  ✓ Checkout Repository
+  ✓ Set up Python
+  ✓ Install dependencies
+  ✓ Print working directory
+  ✓ Run Linter
+  ✓ Post Set up Python
+  ✓ Post Checkout Repository
+  ✓ Complete job
+
+Job: Lint JavaScript Files  -  success
+  ✓ Set up job
+  ✓ Checkout Repository
+  ✓ Install Node.js
+  ✓ Install JSHint
+  ✓ Run Linter
+  ✓ Post Install Node.js
+  ✓ Post Checkout Repository
+  ✓ Complete job
+
+----- Log output: Lint Python Files -----
+Complete job name: Lint Python Files
+Run actions/checkout@v3
+Run actions/setup-python@v4
+Successfully set up CPython (3.12.16)
+Run python -m pip install --upgrade pip
+  pip install flake8
+Successfully installed flake8-7.5.0 mccabe-0.7.0 pycodestyle-2.15.0 pyflakes-4.1.0
+Run pwd
+/home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone
+Run pwd
+  find . -name "*.py" -exec flake8 {} +
+  echo "Linted all the python files successfully"
+/home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone
+Linted all the python files successfully
+Post job cleanup.
+Post job cleanup.
+Cleaning up orphan processes
+
+----- Log output: Lint JavaScript Files -----
+Complete job name: Lint JavaScript Files
+Run actions/checkout@v3
+Run actions/setup-node@v3
+Attempting to download 14...
+Environment details
+node: v14.21.3
+npm: 6.14.18
+Run npm install jshint --global
+/opt/hostedtoolcache/node/14.21.3/x64/bin/jshint -> /opt/hostedtoolcache/node/14.21.3/x64/lib/node_modules/jshint/bin/jshint
++ jshint@2.13.6
+added 31 packages from 14 contributors in 1.419s
+Run find ./server/database -name "*.js" -exec jshint {} +
+  echo "Linted all the js files successfully"
+Linted all the js files successfully
+Post job cleanup.
+Post job cleanup.
+Cleaning up orphan processes
