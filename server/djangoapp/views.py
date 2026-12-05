@@ -40,6 +40,7 @@ def login_user(request):
         data = {"userName": username, "status": "Authenticated"}
     return JsonResponse(data)
 
+
 # Return all car makes and models, populating the tables if empty
 def get_cars(request):
     count = CarMake.objects.filter().count()
@@ -61,6 +62,7 @@ def logout_request(request):
     # Return empty username
     data = {"userName": ""}
     return JsonResponse(data)
+
 
 # Create a `registration` view to handle sign up request
 @csrf_exempt
@@ -96,6 +98,7 @@ def registration(request):
     else:
         data = {"userName": username, "error": "Already Registered"}
         return JsonResponse(data)
+
 
 # Update the `get_dealerships` view to return a list of dealerships
 # (all dealers by default, or only those in a given state)
